@@ -1,5 +1,5 @@
 server:
-  port: 8080 # Puerto del Gateway
+  port: 8084 # Puerto del Gateway
 
 spring:
   application:
